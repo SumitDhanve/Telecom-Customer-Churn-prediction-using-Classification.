@@ -65,4 +65,4 @@ Users can input customer details (e.g., tenure, charges, contract type) and get 
 ### Run the app:
 streamlit run app.py
 ```bash
-streamlit run app.py
+streamlit run churn_prediction.py
